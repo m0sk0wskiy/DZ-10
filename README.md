@@ -1,4 +1,6 @@
 # Домашняя работы к 10 лабе
+# Условие
+Разработать программу с использованием собственных функций для вычисления площади, вывода определения и рисования геометрической фигуры.
 # 1.Алгоритм работы и блок схема
 1. Начало работы. Настройка русской локали для корректного отображения текста в консоли.
 2. Ввод исходных данных. Пользователь вводит длины четырех сторон четырехугольника (a, b, c, d), радиус вписанной окружности (r) и символ для отрисовки контура (symbol).
@@ -15,11 +17,11 @@
 <img width="1434" height="2041" alt="изображение" src="https://github.com/user-attachments/assets/20fe47ed-c9c2-445b-bc9b-67534fe4b9d5" />
 
 # Используемые функции
-float area_quadrilateral(float a, float b, float c, float d, float r)
-void print_definition()
-void draw_quadrilateral(int height, char symbol)
-float get_radius(float r)
-float compare_quadrilaterals(float s1, float s2)
+- float area_quadrilateral(float a, float b, float c, float d, float r)
+- void print_definition()
+- void draw_quadrilateral(int height, char symbol)
+- float get_radius(float r)
+- float compare_quadrilaterals(float s1, float s2)
 
 # Реализация программы
 # Информация о разработчике
